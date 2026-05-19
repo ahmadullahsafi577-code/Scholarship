@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Global Scholarship Center - Your Gateway to World-Class Education</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="icon" href="./Logo1.jpeg">
+<link rel="stylesheet" href="./app.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="container">
+    <div class="topbar-left">
+      <span><i class="fas fa-envelope"></i> info@globalscholarshipcenter.com</span>
+      <span><i class="fas fa-map-marker-alt"></i> Main Office, Global Scholarship Center</span>
+    </div>
+    <div class="topbar-right">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      <a href="#"><i class="fab fa-youtube"></i></a>
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <img src="./Logo1.jpeg" alt="GSC Logo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <div style="display:none;width:50px;height:50px;background:var(--blue);border-radius:50%;align-items:center;justify-content:center;font-weight:900;font-size:16px;">GSC</div>
+        <div class="logo-text">
+          <span class="name">Global Scholarship Center</span>
+          <span class="tagline">Your Gateway to World Education</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#countries">Study Abroad</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li>
+          <a href="#">More ▾</a>
+          <div class="dropdown">
+            <a href="#contact"><i class="fas fa-phone"></i> Contact</a>
+            <a href="#gallery"><i class="fas fa-images"></i> Gallery</a>
+            <a href="#testimonials"><i class="fas fa-star"></i> Testimonials</a>
+            <a href="#process"><i class="fas fa-list"></i> How It Works</a>
+          </div>
+        </li>
+        <li><a href="#contact" class="nav-cta">Book Appointment</a></li>
+      </ul>
+      <div class="hamburger" onclick="toggleNav()" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+</nav>
+<div class="nav-close" id="navClose" onclick="toggleNav()">✕</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-orbs">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+  <div class="container" style="position:relative;z-index:2;width:100%;">
+    <div class="hero-content">
+      <div class="hero-left">
+        <div class="hero-badge"><i class="fas fa-star"></i> Trusted Educational Consultancy</div>
+        <h1 class="hero-title">
+          Unlock Your<br>
+          <span class="accent">Global</span><br>
+          <span class="gold">Academic Future</span>
+        </h1>
+        <p class="hero-desc">
+          We empower students to achieve international academic success through expert counseling, 
+          seamless admissions guidance, and comprehensive visa support across the world's top destinations.
+        </p>
+        <div class="hero-btns">
+          <a href="#contact" class="btn-primary"><i class="fas fa-calendar-check"></i> Book Free Consultation</a>
+          <a href="#countries" class="btn-outline"><i class="fas fa-globe"></i> Explore Countries</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat"><span class="num">5+</span><span class="label">Years Experience</span></div>
+          <div class="hero-stat"><span class="num">500+</span><span class="label">Students Placed</span></div>
+          <div class="hero-stat"><span class="num">20+</span><span class="label">Partner Universities</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-slider" id="heroSlider">
+          <div class="slide slide-uk active">
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+              <span class="slide-tag">🇬🇧 United Kingdom</span>
+              <h3>Study in the UK</h3>
+              <p>World-renowned universities and life-changing academic experiences await.</p>
+              <a href="#contact" class="slide-btn">Book Appointment <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="slide slide-canada">
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+              <span class="slide-tag">🇨🇦 Canada</span>
+              <h3>Study in Canada</h3>
+              <p>Top-ranked universities with work rights and pathway to residency.</p>
+              <a href="#contact" class="slide-btn">Book Appointment <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="slide slide-germany">
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+              <span class="slide-tag">🇩🇪 Germany</span>
+              <h3>Study in Germany</h3>
+              <p>Free education and engineering excellence at German universities.</p>
+              <a href="#contact" class="slide-btn">Book Appointment <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="slider-dots">
+            <div class="dot active" onclick="goToSlide(0)"></div>
+            <div class="dot" onclick="goToSlide(1)"></div>
+            <div class="dot" onclick="goToSlide(2)"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES STRIP -->
+<section class="services-strip" id="services">
+  <div class="container">
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-user-graduate"></i></div>
+        <h3>Counseling</h3>
+        <p>Expert study counseling with professional advisors who understand your unique academic goals.</p>
+        <a href="#contact" class="service-link">Get Started <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-university"></i></div>
+        <h3>Admission</h3>
+        <p>Simplifying your journey to global university admission with end-to-end application support.</p>
+        <a href="#contact" class="service-link">Get Started <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-passport"></i></div>
+        <h3>Study Visa</h3>
+        <p>Expert professional support for a smooth and successful visa application process.</p>
+        <a href="#contact" class="service-link">Get Started <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+        <h3>Academy</h3>
+        <p>Unlock global opportunities with professional training events, workshops and seminars.</p>
+        <a href="#contact" class="service-link">Get Started <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about section" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image-wrap">
+        <div class="about-logo-display">
+          <div class="about-ring ring-1"></div>
+          <div class="about-ring ring-2"></div>
+          <img src="./Logo1.jpeg" alt="GSC Logo" style="position:relative;z-index:1;">
+        </div>
+      </div>
+      <div class="about-content">
+        <div class="section-tag">About Us</div>
+        <h2 class="section-title">Golden Years of Excellence in Education</h2>
+        <p class="section-desc" style="max-width:100%;margin-bottom:24px;">
+          Our mission is to empower young minds through comprehensive educational services that promote 
+          international academic success. We work closely with students to understand their goals, offering 
+          expert advice and resources to navigate the application process, choose the right institutions, 
+          and secure global higher education opportunities.
+        </p>
+        <ul class="about-features">
+          <li><i class="fas fa-check-circle"></i> Save money — we are here to help you find the best options</li>
+          <li><i class="fas fa-check-circle"></i> Grow — Focus on your strengths before making selections</li>
+          <li><i class="fas fa-check-circle"></i> Top universities and best scholarship opportunities worldwide</li>
+          <li><i class="fas fa-check-circle"></i> Professional, honest and transparent services every step</li>
+        </ul>
+        <div class="about-stats">
+          <div class="stat-box"><span class="num">5+</span><span class="label">Years Active</span></div>
+          <div class="stat-box"><span class="num">500+</span><span class="label">Students Helped</span></div>
+          <div class="stat-box"><span class="num">20+</span><span class="label">Countries</span></div>
+          <div class="stat-box"><span class="num">98%</span><span class="label">Visa Success Rate</span></div>
+        </div>
+        <a href="#contact" class="btn-primary" style="margin-top:8px;"><i class="fas fa-phone"></i> Contact Us Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COUNTRIES -->
+<section class="countries section" id="countries">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Destinations</div>
+      <h2 class="section-title">Study Abroad Destinations</h2>
+      <p class="section-desc">Explore the world's best education destinations. We guide you every step of the way — from application to arrival.</p>
+    </div>
+    <div class="countries-grid">
+      <div class="country-card">
+        <div class="country-card-img"><span style="position:relative;z-index:1;">🇬🇧</span></div>
+        <div class="country-card-body">
+          <h3>Study in United Kingdom</h3>
+          <p>World-class universities and incredible opportunities. Top destinations include Oxford, Cambridge, UCL, and Imperial College.</p>
+          <span class="country-tag">Top Ranked</span>
+        </div>
+      </div>
+      <div class="country-card">
+        <div class="country-card-img"><span style="position:relative;z-index:1;">🇫🇷</span></div>
+        <div class="country-card-body">
+          <h3>Study in France</h3>
+          <p>From affordable tuition to rich culture, France offers leading institutions for international students.</p>
+          <span class="country-tag">Affordable</span>
+        </div>
+      </div>
+      <div class="country-card">
+        <div class="country-card-img"><span style="position:relative;z-index:1;">🇩🇪</span></div>
+        <div class="country-card-body">
+          <h3>Study in Germany</h3>
+          <p>Free education and engineering excellence. Germany offers tuition-free programs at public universities.</p>
+          <span class="country-tag">Free Education</span>
+        </div>
+      </div>
+      <div class="country-card">
+        <div class="country-card-img"><span style="position:relative;z-index:1;">🇮🇪</span></div>
+        <div class="country-card-body">
+          <h3>Study in Ireland</h3>
+          <p>World-class education in a welcoming environment. Ireland is a gateway to EU opportunities.</p>
+          <span class="country-tag">EU Gateway</span>
+        </div>
+      </div>
+      <div class="country-card">
+        <div class="country-card-img"><span style="position:relative;z-index:1;">🇦🇹</span></div>
+        <div class="country-card-body">
+          <h3>Study in Austria</h3>
+          <p>Safe environment, affordable education with work rights. Austria offers excellent quality of life.</p>
+          <span class="country-tag">Work Rights</span>
+        </div>
+      </div>
+      <div class="country-card">
+        <div class="country-card-img"><span style="position:relative;z-index:1;">🇳🇱</span></div>
+        <div class="country-card-body">
+          <h3>Study in Netherlands</h3>
+          <p>Top-ranked programs and flexible work options. Netherlands is a hub of innovation and research.</p>
+          <span class="country-tag">Innovation Hub</span>
+        </div>
+      </div>
+      <div class="country-card">
+        <div class="country-card-img"><span style="position:relative;z-index:1;">🇨🇦</span></div>
+        <div class="country-card-body">
+          <h3>Study in Canada</h3>
+          <p>Globally ranked universities with generous work rights and pathways to permanent residency.</p>
+          <span class="country-tag">PR Pathway</span>
+        </div>
+      </div>
+      <div class="country-card">
+        <div class="country-card-img"><span style="position:relative;z-index:1;">🇹🇷</span></div>
+        <div class="country-card-body">
+          <h3>Study in Türkiye</h3>
+          <p>Affordable education and cultural diversity. Turkey offers many scholarship opportunities.</p>
+          <span class="country-tag">Scholarships</span>
+        </div>
+      </div>
+      <div class="country-card">
+        <div class="country-card-img"><span style="position:relative;z-index:1;">🇨🇳</span></div>
+        <div class="country-card-body">
+          <h3>Study in China</h3>
+          <p>Scholarship-friendly, top universities and growing opportunities in Asia's economic powerhouse.</p>
+          <span class="country-tag">Scholarship Friendly</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process section" id="process">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">How It Works</div>
+      <h2 class="section-title">Your Path to Global Education</h2>
+      <p class="section-desc">Our streamlined process ensures you're guided at every step of your international study journey.</p>
+    </div>
+    <div class="process-steps">
+      <div class="process-step">
+        <div class="step-num">01</div>
+        <h3>Free Consultation</h3>
+        <p>Meet with our expert advisors to discuss your goals, academic background, and preferred destinations.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">02</div>
+        <h3>University Selection</h3>
+        <p>We shortlist the best universities and programs that match your profile, goals, and budget.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">03</div>
+        <h3>Application & Admission</h3>
+        <p>Our team prepares and submits your complete application, handling all documentation professionally.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">04</div>
+        <h3>Visa & Departure</h3>
+        <p>We guide you through the visa process and pre-departure preparations for a smooth transition.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials section" id="testimonials">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Student Reviews</div>
+      <h2 class="section-title">What Our Students Say</h2>
+      <p class="section-desc">Hear from the students whose lives we've transformed through expert guidance and support.</p>
+    </div>
+    <div class="testimonials-slider">
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>Global Scholarship Center helped me through every step, from admission to visa. Very professional. I truly recommend them to every student seeking to study abroad.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">N</div>
+          <div class="author-info">
+            <div class="name">Mr. Noorzad</div>
+            <div class="role">UK Visa / Bachelor's Degree</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>I am really thankful. Professional service throughout my UK study visa process. Everything went smoothly and I highly recommend their services to anyone.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">G</div>
+          <div class="author-info">
+            <div class="name">Dr. Ghafari</div>
+            <div class="role">UK Visa / Master's Degree</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>I'm grateful for their honest support in my Netherlands application. Everything was handled smoothly and transparently. Truly a world-class consultancy.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">F</div>
+          <div class="author-info">
+            <div class="name">Mr. Fazli</div>
+            <div class="role">Netherlands Study Visa</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>Professional and honest. They supported me step by step through my Netherlands study visa process, always on time. I strongly recommend the team!</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">R</div>
+          <div class="author-info">
+            <div class="name">Mr. Rezai</div>
+            <div class="role">Netherlands Visa</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>I'm satisfied with the services. They were honest, responsive, and provided professional support throughout the entire process. Highly recommend them!</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">K</div>
+          <div class="author-info">
+            <div class="name">Mr. KarimKhail</div>
+            <div class="role">UK Study Visa</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>Really thankful for their professional support in my UK Master's process. They were honest, helpful, and always available whenever I needed guidance.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">S</div>
+          <div class="author-info">
+            <div class="name">Mr. Sadat</div>
+            <div class="role">UK Visa / Master's Degree</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery section" id="gallery">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Our Gallery</div>
+      <h2 class="section-title">Moments & Achievements</h2>
+      <p class="section-desc">Celebrating the success stories and milestones of our Global Scholarship Center community.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item gallery-bg-1">🎓<div class="gallery-overlay"><i class="fas fa-expand-arrows-alt" style="color:white;"></i></div></div>
+      <div class="gallery-item gallery-bg-2">🌍<div class="gallery-overlay"><i class="fas fa-expand-arrows-alt" style="color:white;"></i></div></div>
+      <div class="gallery-item gallery-bg-3">📚<div class="gallery-overlay"><i class="fas fa-expand-arrows-alt" style="color:white;"></i></div></div>
+      <div class="gallery-item gallery-bg-4">✈️<div class="gallery-overlay"><i class="fas fa-expand-arrows-alt" style="color:white;"></i></div></div>
+      <div class="gallery-item gallery-bg-5">🏆<div class="gallery-overlay"><i class="fas fa-expand-arrows-alt" style="color:white;"></i></div></div>
+      <div class="gallery-item gallery-bg-6">🎯<div class="gallery-overlay"><i class="fas fa-expand-arrows-alt" style="color:white;"></i></div></div>
+      <div class="gallery-item gallery-bg-7">🌟<div class="gallery-overlay"><i class="fas fa-expand-arrows-alt" style="color:white;"></i></div></div>
+      <div class="gallery-item gallery-bg-8">📜<div class="gallery-overlay"><i class="fas fa-expand-arrows-alt" style="color:white;"></i></div></div>
+      <div class="gallery-item gallery-bg-9">🎉<div class="gallery-overlay"><i class="fas fa-expand-arrows-alt" style="color:white;"></i></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<section class="cta-band">
+  <div class="container">
+    <h2>Ready to Begin Your Global Journey?</h2>
+    <p>Don't hesitate — take the first step toward your international academic future today.</p>
+    <a href="#contact" class="btn-white"><i class="fas fa-calendar-check"></i> Book a Free Appointment</a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact section" id="contact">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Get In Touch</div>
+      <h2 class="section-title">Don't Hesitate to Contact</h2>
+      <p class="section-desc">Our expert team is ready to help you take the next step toward your dream education.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h2 class="section-title">We're Here to Help You Succeed</h2>
+        <p>Reach out to our professional team for a free consultation. We guide students in securing admissions and study visas worldwide.</p>
+        <div class="contact-detail">
+          <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div class="contact-detail-text">
+            <div class="label">Main Office</div>
+            <div class="value">Global Scholarship Center, Main Office</div>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon"><i class="fas fa-phone"></i></div>
+          <div class="contact-detail-text">
+            <div class="label">Phone</div>
+            <div class="value">+1 (800) GSC-HELP</div>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+          <div class="contact-detail-text">
+            <div class="label">Email</div>
+            <div class="value">info@globalscholarshipcenter.com</div>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon"><i class="fas fa-clock"></i></div>
+          <div class="contact-detail-text">
+            <div class="label">Working Hours</div>
+            <div class="value">Mon – Sat: 8am – 5pm | Friday: Closed</div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form">
+        <h3>Get a Free Quote</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label>First Name</label>
+            <input type="text" placeholder="Your first name">
+          </div>
+          <div class="form-group">
+            <label>Last Name</label>
+            <input type="text" placeholder="Your last name">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="your@email.com">
+          </div>
+          <div class="form-group">
+            <label>Phone</label>
+            <input type="tel" placeholder="+1 000 000 0000">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Select Service</label>
+          <select>
+            <option value="">Choose a service...</option>
+            <option>Study Counseling</option>
+            <option>University Admission</option>
+            <option>Study Visa Assistance</option>
+            <option>Scholarship Application</option>
+            <option>Academy / Training</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Preferred Country</label>
+          <select>
+            <option value="">Select destination...</option>
+            <option>United Kingdom</option>
+            <option>France</option>
+            <option>Germany</option>
+            <option>Ireland</option>
+            <option>Austria</option>
+            <option>Netherlands</option>
+            <option>Canada</option>
+            <option>Türkiye</option>
+            <option>China</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Your Message</label>
+          <textarea placeholder="Tell us about your educational goals and how we can help you..."></textarea>
+        </div>
+        <button class="btn-submit" onclick="submitForm()">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#" class="logo" style="margin-bottom:20px;display:flex;">
+          <img src="/mnt/user-data/uploads/Logo3.png" alt="GSC Logo" style="width:50px;height:50px;object-fit:contain;filter:drop-shadow(0 0 8px rgba(10,26,255,0.5));" onerror="this.style.display='none'">
+          <div class="logo-text">
+            <span class="name">Global Scholarship<br>Center</span>
+          </div>
+        </a>
+        <p>Global Scholarship Center is a trusted educational consultancy helping students achieve international academic success and build brighter futures worldwide.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-btn"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-btn"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Information</h4>
+        <ul class="footer-links">
+          <li><a href="#about"><i class="fas fa-chevron-right"></i> About Us</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Careers</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Terms & Policy</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> FAQ</a></li>
+          <li><a href="#gallery"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Scholarships</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Study Abroad</h4>
+        <ul class="footer-links">
+          <li><a href="#"><i class="fas fa-chevron-right"></i> 🇬🇧 United Kingdom</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> 🇫🇷 France</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> 🇩🇪 Germany</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> 🇮🇪 Ireland</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> 🇨🇦 Canada</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> 🇳🇱 Netherlands</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Now</h4>
+        <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><span>Global Scholarship Center, Main Office</span></div>
+        <div class="footer-contact-item"><i class="fas fa-phone"></i><span>+1 (800) GSC-HELP</span></div>
+        <div class="footer-contact-item"><i class="fas fa-envelope"></i><span>info@globalscholarshipcenter.com</span></div>
+        <div class="footer-contact-item"><i class="fas fa-clock"></i><span>Mon – Sat: 8am – 5pm<br>Friday: Closed</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;width:100%;">
+      <span>© 2026 Global Scholarship Center. All rights reserved.</span>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to Top -->
+<button id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+<script src="./app.js"></script>
+</body>
+</html>
